@@ -1,0 +1,9 @@
+{
+  "name": "intelligence-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-08",
+  "observability": {
+    "enabled": true
+  },
+  "upload_source_maps": true
+}
