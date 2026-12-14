@@ -1,5 +1,3 @@
 # Cloudflare Labs
 
-Lab 01: Sentinel — cybersecurity intelligence agent.
-
-Stage 1 verifies GitHub-to-Cloudflare deployment. No AI inference or secrets are enabled yet.
+Sentinel v0.2: protected Workers AI advisory analysis and durable investigation history. Stores the latest 20 investigations in one lab agent. Use fictional or public data only. No autonomous calls yet.

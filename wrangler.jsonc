@@ -8,5 +8,24 @@
   "upload_source_maps": true,
   "ai": {
     "binding": "AI"
-  }
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "SentinelAgent",
+        "class_name": "SentinelAgent"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "SentinelAgent"
+      ]
+    }
+  ]
 }

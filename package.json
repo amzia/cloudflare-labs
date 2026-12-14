@@ -1,6 +1,6 @@
 {
   "name": "intelligence-agent",
-  "version": "0.0.1",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "dev": "wrangler dev",
@@ -8,5 +8,8 @@
   },
   "devDependencies": {
     "wrangler": "4.173.1"
+  },
+  "dependencies": {
+    "agents": "latest"
   }
 }
