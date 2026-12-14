@@ -27,5 +27,12 @@
         "SentinelAgent"
       ]
     }
+  ],
+  "workflows": [
+    {
+      "name": "sentinel-investigation",
+      "binding": "INVESTIGATION",
+      "class_name": "InvestigationWorkflow"
+    }
   ]
 }

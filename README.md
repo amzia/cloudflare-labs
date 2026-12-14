@@ -1,3 +1,3 @@
 # Cloudflare Labs
 
-Sentinel v0.2: protected Workers AI advisory analysis and durable investigation history. Stores the latest 20 investigations in one lab agent. Use fictional or public data only. No autonomous calls yet.
+Sentinel v0.4: reactive agent plus durable planned investigation. Two CVEs maximum per durable investigation, four public intelligence jobs, two model calls, no automatic schedule. Use public or fictional data only.
