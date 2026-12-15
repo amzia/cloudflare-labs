@@ -1,6 +1,6 @@
 {
   "name": "intelligence-agent",
-  "version": "0.2.0",
+  "version": "0.7.0",
   "private": true,
   "scripts": {
     "dev": "wrangler dev",
@@ -10,6 +10,8 @@
     "wrangler": "4.173.1"
   },
   "dependencies": {
-    "agents": "latest"
+    "agents": "latest",
+    "@modelcontextprotocol/server": "2.3.1",
+    "zod": "^4.0.0"
   }
 }
