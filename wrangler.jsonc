@@ -17,6 +17,10 @@
       {
         "name": "SentinelAgent",
         "class_name": "SentinelAgent"
+      },
+      {
+        "name": "AegisAgent",
+        "class_name": "AegisAgent"
       }
     ]
   },
@@ -25,6 +29,12 @@
       "tag": "v1",
       "new_sqlite_classes": [
         "SentinelAgent"
+      ]
+    },
+    {
+      "tag": "v2",
+      "new_sqlite_classes": [
+        "AegisAgent"
       ]
     }
   ],

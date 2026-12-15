@@ -1,3 +1,3 @@
 # Cloudflare Labs
 
-Sentinel v0.7: reactive investigation, durable workflows, optional human review, opt-in daily monitoring, and authenticated read-only MCP tools at /mcp. Lab bearer authentication only; no OAuth or production multi-tenant isolation. Use public or fictional data only.
+Sentinel v0.8 adds Aegis, a separate SQLite-backed risk assessment agent. Aegis uses an in-process MCP protocol client to discover and invoke Sentinel's read-only tools, then makes one AI assessment using fictional organizational context. Shared Worker and lab token, not production tenant isolation. No additional scheduled work.
